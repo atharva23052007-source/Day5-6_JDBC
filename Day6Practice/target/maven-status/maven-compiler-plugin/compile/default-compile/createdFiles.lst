@@ -1,0 +1,5 @@
+com\day6practice\PracticeApp.class
+com\day6practice\Student.class
+com\day6practice\StudentDAO.class
+com\day6practice\DBConnection.class
+com\day6practice\JdbcExamples.class
