@@ -1,0 +1,39 @@
+CAMPUSLEDGER - SAMPLE SESSION (illustrative output)
+
++--------------------------------------------------+
+|               CAMPUS LEDGER  /  JDBC             |
+|          Student Records - MySQL Edition         |
++--------------------------------------------------+
+
+================= CONTROL DESK =================
+ 1. Add new student
+ 2. View all students
+ 3. Search student (ID / name)
+ 4. Update student details
+ 5. Delete student
+ 6. Display table metadata
+ 7. Exit
+================================================
+Choose an option: 1
+
+[ NEW STUDENT ENTRY ]
+Full name: Riya Kulkarni
+Email: riya.kulkarni@example.com
+Age: 20
+Course: Computer Engineering
+Marks (0-100): 89.5
+Student saved. Ledger ID: 4
+
+Choose an option: 6
+
+[ TABLE BLUEPRINT / RESULTSET METADATA ]
+NO.   COLUMN               SQL TYPE                 NULLABLE
+-----------------------------------------------------------------
+1     id                   INT                      NO
+2     name                 VARCHAR                  NO
+3     email                VARCHAR                  YES
+4     age                  INT                      YES
+5     course               VARCHAR                  YES
+6     marks                DOUBLE                   YES
+
+Metadata read dynamically from ResultSetMetaData.
